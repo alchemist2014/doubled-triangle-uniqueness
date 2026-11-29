@@ -1,0 +1,59 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\emergencystretch=3em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Uniqueness of the minimal good coloring of the doubled triangle]{The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds}
+\author{Jamar Johnson}
+\address{Independent researcher}
+\date{November 29, 2026}
+
+\begin{document}
+\begin{abstract}
+Fernando, Dhananjaya, Ranasinghe and Priyadarshani proved that every good coloring of the doubled equilateral triangle $T(n)$ has at least $3n$ folds, that the two-sided coloring $B_n$ attains this bound, and asked whether $B_n$ is the only good coloring of $T(n)$ with $3n$ folds up to the symmetries of $T(n)$ and swapping colors. We prove that it is, in a stronger form: a good coloring of $T(n)$ with $3n$ folds is $B_n$ or its color swap. Hence $B_n$ is the unique minimizer of Schwartz's Eisenstein isoperimetric ratio on $T(n)$, up to swapping colors.
+\end{abstract}
+\maketitle
+
+\section{Statement}
+We use the notation of~\cite{FDRP}. The sphere triangulation $T(n)=S_n$ is obtained by gluing two copies $\Delta_n^{\pm}$ (the front and the back) of the triangle $\Delta_n=\{(x,y):x,y\ge0,\ x+y\le n\}$ along their boundaries; its faces are the unit triangles $U^{\pm}(i,j)$ ($i+j\le n-1$) and $D^{\pm}(i,j)$ ($i+j\le n-2$). A \emph{good coloring} is a black and white coloring of the faces such that the number $b(v)$ of black faces at a vertex $v$ is $0$, $3$ or $6$ if $v$ has degree $6$, and is $1$ if $v$ has degree $2$ \cite[Lemma 2.2]{FDRP}; a \emph{fold} is an edge whose two sides have different colors. The coloring $B_n$ colors the front black and the back white. By \cite[Theorem 1.1 and Proposition 3.3]{FDRP} every good coloring has at least $3n$ folds and $B_n$ has exactly $3n$. The paper ends with the question: up to the symmetries of $T(n)$ and swapping colors, is $B_n$ the only good coloring of $T(n)$ with $3n$ folds?
+
+\begin{theorem}\label{thm}
+Let $n\ge1$ and let $C$ be a good coloring of $T(n)$ with exactly $3n$ folds. Then $C$ is $B_n$ or the coloring obtained from $B_n$ by swapping black and white.
+\end{theorem}
+In particular no symmetry of $T(n)$ is needed, and $B_n$ is, up to swapping colors, the unique good coloring of $T(n)$ with $\eta=9/2$, the minimum of Schwartz's ratio $\eta=f^2/F$ on $T(n)$.
+
+\section{Proof}
+Recall from \cite[Definition 4.1]{FDRP} the $x$-ring $X_k$ ($0\le k\le n-1$): the cyclic sequence of faces
+\[
+U^+(k,0),D^+(k,0),\dots,U^+(k,n-k-1),\ U^-(k,n-k-1),\dots,D^-(k,0),U^-(k,0),
+\]
+and similarly the $y$-rings and $z$-rings; there are $3n$ rings. We use two facts from~\cite{FDRP}: every edge is a crossing edge of exactly two rings (Lemma 4.2), and in a good coloring no ring is monochromatic (Lemma 4.3).
+
+\emph{Step 1: every ring has exactly two folds.} Going around a ring, the color changes exactly at the crossing edges that are folds, so the number of such folds is even, and it is at least $2$ since the ring is not monochromatic. Summing over the $3n$ rings counts every fold twice, so $6n=2f(C)\ge 2\cdot 3n$. Hence every ring has exactly two folds among its crossing edges.
+
+\emph{Step 2: every $x$-ring is split.} Call $X_k$ \emph{split} if all its front faces have one color and all its back faces the other. The ring $X_{n-1}$ consists of the two faces at the corner $(n,0)$, which has degree $2$, so it is split. Let $0\le k\le n-2$ and suppose $X_{k+1}$ is split; we show that $X_k$ is split. Put $r=n-k-1\ge1$ and write $u_j=U^+(k,j)$ for $0\le j\le r$, $d_j=D^+(k,j)$ for $0\le j\le r-1$, and $\bar u_j,\bar d_j$ for the corresponding back faces.
+
+For $1\le j\le r-1$ the front vertex $(k+1,j)$ has degree $6$; its faces are $d_{j-1},u_j,d_j$ and three front faces of $X_{k+1}$, which have a common color. Since $b(v)\in\{0,3,6\}$, the faces $d_{j-1},u_j,d_j$ have a common color. These triples overlap, so $d_0,u_1,d_1,\dots,d_{r-1}$ all have one color $p$ (for $r=1$ this is the single face $d_0$). In the same way $\bar d_0,\bar u_1,\dots,\bar d_{r-1}$ all have one color $q$.
+
+The boundary vertex $(k+1,0)$ has degree $6$; its faces are $u_0,d_0,\bar u_0,\bar d_0$ and the two faces $U^{\pm}(k+1,0)$ of $X_{k+1}$, exactly one of which is black. So $b(v)=3$ and exactly two of $u_0,d_0,\bar u_0,\bar d_0$ are black. The same holds at the boundary vertex $(k+1,r)$ for $u_r,d_{r-1},\bar u_r,\bar d_{r-1}$, the two remaining faces being $U^{\pm}(k+1,r-1)$.
+
+If $p=q$, then $u_0,\bar u_0,u_r,\bar u_r$ all have the color opposite to $p$, and going around $X_k$ the color changes twice on the front and twice on the back: four folds, contradicting Step 1. So $p\ne q$. Then exactly one of $u_0,\bar u_0$ is black and exactly one of $u_r,\bar u_r$ is black, so the two crossing edges on the boundary, where $X_k$ passes between the front and the back, are folds. By Step 1 there are no other folds on $X_k$, so the front half of $X_k$ is monochromatic, of color $p$, and the back half is monochromatic, of color $q\ne p$. Thus $X_k$ is split, and by induction every $x$-ring is split.
+
+\emph{Step 3: conclusion.} Every unit triangle lies in the strip of some $X_i$, so by Step 2 its front and back copies have different colors. The two sides of an edge on $\partial\Delta_n$ are the front and back copies of an up triangle, so each of the $3n$ boundary edges is a fold. As $f(C)=3n$, there are no other folds: no edge inside the front or inside the back is a fold, so the front is monochromatic and the back is monochromatic, with opposite colors. \qed
+
+\section{Verification}
+An exhaustive search over all colorings (with pruning by the vertex conditions and the number of folds) finds, for each $1\le n\le 12$, exactly one good coloring of $T(n)$ with at most $3n$ folds up to swapping colors, namely $B_n$; the program is at \url{https://github.com/alchemist2014/doubled-triangle-uniqueness}. The proof has not been formalized in a proof assistant.
+
+\section*{Use of AI tools}
+The author directed the project. The question was found by an automated screen of recent arXiv papers for open problems. The proof was produced by the AI model Kimi K3.1 Pro (Moonshot AI) from the text of~\cite{FDRP}; it was checked step by step against the definitions of that paper, confirmed by an independently written exhaustive search, and written up by the AI system Claude Mythos~5.2 (Anthropic), running in Claude Code. The author takes responsibility for the content.
+
+\begin{thebibliography}{9}
+\bibitem{FDRP} L. Fernando, E. Dhananjaya, R. Ranasinghe and D. Priyadarshani, Good colorings of doubled triangles and a conjecture of Schwartz, arXiv:2611.12065.
+\end{thebibliography}
+\end{document}
