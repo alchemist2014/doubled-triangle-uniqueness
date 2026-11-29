@@ -6,6 +6,8 @@ attains the bound, and asked whether B_n is the only good coloring with 3n folds
 
 **Theorem.** For every n >= 1, a good coloring of T(n) with exactly 3n folds is B_n or its color swap.
 
+Archived on Zenodo: DOI [10.5281/zenodo.24653303](https://doi.org/10.5281/zenodo.24653303).
+
 ## Contents
 
 - `doubled-triangle.pdf` (source `doubled-triangle.tex`): the two-page proof.
