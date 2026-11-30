@@ -20,6 +20,10 @@ Fernando, Dhananjaya, Ranasinghe and Priyadarshani proved that every good colori
 \end{abstract}
 \maketitle
 
+\medskip\noindent\textbf{Note on earlier work (added November 30, 2026).} After this note was first posted, the author learned that the Omega Institute's \texttt{trureturing} project had already proved this uniqueness statement, with a Lean formalization (blueprint \emph{Minimum-fold colorings of doubled triangles}, Theorem 1.26, last changed November 27, 2026, \url{https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S0/FiniteGeometry/DoubledTriangleFolds.html}), two days before this note. The result is therefore not new; this note is an independent written proof.
+\medskip
+
+
 \section{Statement}
 We use the notation of~\cite{FDRP}. The sphere triangulation $T(n)=S_n$ is obtained by gluing two copies $\Delta_n^{\pm}$ (the front and the back) of the triangle $\Delta_n=\{(x,y):x,y\ge0,\ x+y\le n\}$ along their boundaries; its faces are the unit triangles $U^{\pm}(i,j)$ ($i+j\le n-1$) and $D^{\pm}(i,j)$ ($i+j\le n-2$). A \emph{good coloring} is a black and white coloring of the faces such that the number $b(v)$ of black faces at a vertex $v$ is $0$, $3$ or $6$ if $v$ has degree $6$, and is $1$ if $v$ has degree $2$ \cite[Lemma 2.2]{FDRP}; a \emph{fold} is an edge whose two sides have different colors. The coloring $B_n$ colors the front black and the back white. By \cite[Theorem 1.1 and Proposition 3.3]{FDRP} every good coloring has at least $3n$ folds and $B_n$ has exactly $3n$. The paper ends with the question: up to the symmetries of $T(n)$ and swapping colors, is $B_n$ the only good coloring of $T(n)$ with $3n$ folds?
 
