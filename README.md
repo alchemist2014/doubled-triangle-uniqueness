@@ -32,3 +32,6 @@ direction of Jamar Johnson.
 ## License
 
 MIT (code), CC BY 4.0 (paper).
+
+---
+Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
