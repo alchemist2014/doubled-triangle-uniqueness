@@ -1,5 +1,7 @@
 # The two-sided coloring is the unique minimum-fold good coloring of the doubled triangle
 
+Paper: https://alchemist2014.github.io/papers/doubled-triangle-uniqueness/
+
 > **Prior work (added Nov 30, 2026).** The result is not new. The Omega Institute's trureturing project proved and formalized it in Lean two days earlier ([blueprint, Theorem 1.26](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S0/FiniteGeometry/DoubledTriangleFolds.html), last changed Nov 27, 2026). This repository is an independent written proof.
 
 Fernando, Dhananjaya, Ranasinghe and Priyadarshani ([arXiv:2611.12065](https://arxiv.org/abs/2611.12065)) proved that
